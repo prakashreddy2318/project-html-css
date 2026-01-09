@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Restaurant</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="mini.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-content">
+      <div class="logo">MyRestaurant</div>
+      <nav class="nav-links">
+        <a href="https://themewagon.gitlab.io/restaurant/#">Home</a>
+        <a href="about">About</a>
+        <a href="https://themewagon.gitlab.io/restaurant/index.html#menu">Menu</a>
+        <a href="reservation">Reservation</a>
+        <a href="contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1>Delicious Food, Fresh Ingredients</h1>
+      <p>Experience the best dining in town with our chef's special menu.</p>
+      <a href="reservation" class="btn-primary">Book a Table</a>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container about">
+      <div class="about-text">
+        <h2>About Our Restaurant</h2>
+        <p>
+          We serve high quality, fresh dishes inspired by seasonal ingredients and local flavors.
+        </p>
+        <p>
+          Our mission is to provide a warm atmosphere and unforgettable dining experience.
+        </p>
+      </div>
+      <div class="about-image">
+        <img src="https://images.pexels.com/photos/262978/pexels-photo-262978.jpeg" alt="Restaurant interior" />
+      </div>
+    </div>
+  </section>
+
+  <section id="menu" class="section section-light">
+    <div class="container">
+      <h2 class="section-title">Our Menu</h2> 
+      <div class="menu-grid">
+        <div class="menu-item">
+          <h3>Grilled Chicken</h3>
+          <p>Served with seasonal vegetables and herb butter sauce.</p>
+          <span class="price">$18</span>
+        </div>
+        <div class="menu-item">
+          <h3>Margherita Pizza</h3>
+          <p>Classic pizza with tomato, mozzarella, and basil.</p>
+          <span class="price">$14</span>
+        </div>
+        <div class="menu-item">
+          <h3>Pasta Alfredo</h3>
+          <p>Creamy Alfredo sauce with parmesan and fresh parsley.</p>
+          <span class="price">$16</span>
+        </div>
+        <div class="menu-item">
+          <h3>Caesar Salad</h3>
+          <p>Crisp romaine, croutons, and parmesan with Caesar dressing.</p>
+          <span class="price">$10</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reservation" class="section">
+    <div class="container">
+      <h2 class="section-title">Book a Table</h2>
+      <form class="reservation-form">
+        <div class="form-row">
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Email Address" required />
+        </div>
+        <div class="form-row">
+          <input type="date" required />
+          <input type="time" required />
+        </div>
+        <div class="form-row">
+          <input type="number" placeholder="Number of Guests" min="1" required />
+        </div>
+        <div class="form-row">
+          <textarea rows="4" placeholder="Special Requests"></textarea>
+        </div>
+        <button type="submit" class="btn-primary">Reserve Now</button>
+      </form>
+    </div>
+  </section>
+
+  <footer id="contact" class="footer">
+    <div class="container footer-content">
+      <div>
+        <h3>Contact Us</h3>
+        <p>123 Main Street, Your City</p>
+        <p>Phone: +91-9876543210</p>
+        <p>Email: info@myrestaurant.com</p>
+      </div>
+      <div>
+        <h3>Follow</h3>
+        <div class="social-links">
+          <a href="https://themewagon.gitlab.io/restaurant/#!"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://themewagon.gitlab.io/restaurant/#!"><i class="fab fa-instagram"></i></a>
+          <a href="https://themewagon.gitlab.io/restaurant/#!"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 MyRestaurant. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
